@@ -1,6 +1,6 @@
 # Calibration Steps
 
-(From the [User's Guide PDF](https://github.com/arachnidlabs/reload-pro/blob/master/User%20Manual.pdf) that can be found in the repo)
+(From the [User's Guide PDF](https://github.com/arachnidlabs/reload-pro/raw/master/User%20Manual.pdf) that can be found in the repo)
 
 Before initial use, calibrate the Re:load Pro. The calibration procedure requires test leads, a power supply capable of supplying at least 2 amps DC, and a current meter, either integrated into the PSU or discrete.
 
