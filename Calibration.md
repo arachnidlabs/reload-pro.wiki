@@ -12,7 +12,7 @@ Before initial use, calibrate the Re:load Pro. The calibration procedure require
 6. The Re:load Pro now attempts to draw approximately 2 amps from the power supply. Rotate the knob until the current measurement matches the actual draw as measured by the current meter. Press the knob.
 7. The Re:load Pro now performs internal calibration operations. Once this is complete, the main screen is again displayed, and calibration is complete.
 
-# Calibration Tips
+# Calibration Tips (Legacy)
 
 (These apply to firmware versions up to and including 1.9.1, versions after 1.9.1 will have a new calibration routine courtesy of PR #71, and neither of these tips are still necessary.)
 
